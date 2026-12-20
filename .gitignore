@@ -1,0 +1,27 @@
+# Dependencies and local-only build output
+node_modules/
+.DS_Store
+Icon?
+/tmp/
+/output/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+*.pem
+*.key
+
+# Keep the reproducible checks and export tools, omit generated media and scratch work.
+/checks/*
+!/checks/verify.cjs
+!/checks/release.cjs
+!/checks/qa_sim.cjs
+!/checks/qa_sim.js
+!/checks/gallery.cjs
+!/checks/gallery.js
+!/checks/gallery_preview.cjs
+!/checks/harp_export.cjs
+!/checks/audio_album.cjs
+!/checks/audio_cover.cjs
+!/checks/audio_encode.cjs

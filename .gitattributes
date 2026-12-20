@@ -1,0 +1,11 @@
+* text=auto
+*.js text eol=lf
+*.cjs text eol=lf
+*.css text eol=lf
+*.woff2 binary
+*.m4a binary
+*.png binary
+*.jpg binary
+*.pdf binary
+dist/** -text linguist-generated=true
+dist/*.html -diff

@@ -1,0 +1,22 @@
+{
+  "name": "skypost",
+  "version": "1.0.0",
+  "description": "云上邮局 · An offline 3D letter flight, constellation instrument and paper aeroplane.",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tools/test.cjs",
+    "test:browser": "node build.cjs --test && node checks/verify.cjs && node build.cjs && node checks/release.cjs",
+    "wallpapers": "node checks/gallery.cjs 3200 && node checks/gallery_preview.cjs",
+    "paper": "node tools/paper.cjs",
+    "album": "node checks/audio_album.cjs && node checks/audio_cover.cjs && node checks/audio_encode.cjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^5.3.2",
+    "@fontsource/zcool-xiaowei": "^5.3.1",
+    "esbuild": "^0.25.4",
+    "playwright": "^1.52.0",
+    "three": "^0.174.0"
+  },
+  "private": true
+}
